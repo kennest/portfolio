@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>CV — Oulai Kennest Davis — Analyste Développeur</title>
+<style>
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --ink: #1b2330;
+    --muted: #5b6575;
+    --accent: #0f6e6a;
+    --accent-soft: #e4f1f0;
+    --side: #13202e;
+    --side-ink: #dbe4ee;
+    --side-muted: #93a3b5;
+    --rule: #e3e7ec;
+  }
+  html, body { background: #fff; }
+  body {
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    color: var(--ink);
+    font-size: 9.2pt;
+    line-height: 1.42;
+    -webkit-print-color-adjust: exact; print-color-adjust: exact;
+  }
+  .page {
+    width: 210mm; height: 297mm;
+    display: grid; grid-template-columns: 66mm 1fr;
+    overflow: hidden; page-break-after: always; break-after: page;
+  }
+  .page:last-child { page-break-after: auto; break-after: auto; }
+
+  /* ---------- Sidebar ---------- */
+  aside {
+    background: var(--side); color: var(--side-ink);
+    padding: 14mm 7mm 12mm 9mm;
+  }
+  .monogram {
+    width: 22mm; height: 22mm; border-radius: 50%;
+    border: 1.5px solid var(--accent); color: #fff;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 19pt; font-weight: 300; letter-spacing: 1px;
+    background: rgba(15,110,106,.25); margin-bottom: 7mm;
+  }
+  aside h3 {
+    font-size: 8pt; letter-spacing: 1.8px; text-transform: uppercase;
+    color: #fff; font-weight: 700; margin: 6.5mm 0 2.5mm;
+    padding-bottom: 1.5mm; border-bottom: 1px solid rgba(255,255,255,.14);
+  }
+  aside h3:first-of-type { margin-top: 0; }
+  .contact div { display: flex; gap: 2.5mm; margin-bottom: 1.8mm; font-size: 8.4pt; word-break: break-word; }
+  .contact span.k { color: var(--accent); font-weight: 700; min-width: 3.5mm; }
+  .skill { margin-bottom: 2.6mm; }
+  .skill b { display: block; font-size: 8.2pt; color: #fff; font-weight: 600; margin-bottom: .6mm; }
+  .tags { display: flex; flex-wrap: wrap; gap: 1.2mm; }
+  .tags i {
+    font-style: normal; font-size: 7.5pt; padding: .4mm 1.8mm;
+    border-radius: 2mm; background: rgba(255,255,255,.08); color: var(--side-ink);
+  }
+  .tags i.hl { background: var(--accent); color: #fff; }
+  aside p, aside li { font-size: 8.2pt; color: var(--side-ink); }
+  aside .sub { color: var(--side-muted); font-size: 7.8pt; }
+  aside ul { list-style: none; }
+  aside li { margin-bottom: 1.6mm; padding-left: 3mm; position: relative; }
+  aside li::before { content: ""; position: absolute; left: 0; top: 1.9mm; width: 1.2mm; height: 1.2mm; background: var(--accent); border-radius: 50%; }
+  .edu { margin-bottom: 2.6mm; }
+  .edu b { color: #fff; font-size: 8.4pt; display: block; }
+
+  /* ---------- Main ---------- */
+  main { padding: 14mm 12mm 12mm 10mm; }
+  header.top h1 { font-size: 23pt; font-weight: 300; letter-spacing: .5px; line-height: 1.05; }
+  header.top h1 strong { font-weight: 800; }
+  header.top .role {
+    margin-top: 2mm; font-size: 10.5pt; font-weight: 700; color: var(--accent);
+    letter-spacing: 1.2px; text-transform: uppercase;
+  }
+  header.top .role-sub { font-size: 8.8pt; color: var(--muted); margin-top: .8mm; }
+
+  .kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2mm; margin: 5mm 0 1mm; }
+  .kpi { background: var(--accent-soft); border-radius: 1.6mm; padding: 2.2mm 2.5mm; }
+  .kpi b { display: block; font-size: 13pt; color: var(--accent); line-height: 1.1; }
+  .kpi span { font-size: 7.4pt; color: var(--muted); line-height: 1.25; display: block; }
+
+  main h2 {
+    font-size: 9pt; letter-spacing: 2px; text-transform: uppercase; font-weight: 800;
+    color: var(--ink); margin: 5.5mm 0 2.5mm; display: flex; align-items: center; gap: 2.5mm;
+  }
+  main h2::after { content: ""; flex: 1; height: 1px; background: var(--rule); }
+  main h2::before { content: ""; width: 4mm; height: 1.2mm; background: var(--accent); border-radius: 1mm; }
+  .profile { color: #2c3646; text-align: justify; }
+
+  .job { margin-bottom: 3.6mm; break-inside: avoid; }
+  .job-head { display: flex; justify-content: space-between; align-items: baseline; gap: 3mm; }
+  .job-head h4 { font-size: 9.8pt; font-weight: 700; }
+  .job-head h4 em { font-style: normal; color: var(--accent); }
+  .job-head .when { font-size: 7.9pt; color: var(--muted); white-space: nowrap; font-weight: 600; }
+  .job .where { font-size: 8pt; color: var(--muted); margin: .3mm 0 1.2mm; }
+  .job ul { padding-left: 4mm; }
+  .job li { margin-bottom: .8mm; }
+  .job li::marker { color: var(--accent); }
+  .stack { margin-top: 1.2mm; font-size: 7.8pt; color: var(--muted); }
+  .stack b { color: var(--accent); font-weight: 700; }
+
+  .projects { display: grid; grid-template-columns: 1fr 1fr; gap: 3mm; }
+  .proj { border: 1px solid var(--rule); border-left: 2.5px solid var(--accent); border-radius: 1.5mm; padding: 2.6mm 3mm; break-inside: avoid; }
+  .proj h5 { font-size: 9pt; font-weight: 700; }
+  .proj .ctx { font-size: 7.6pt; color: var(--accent); font-weight: 600; margin-bottom: 1mm; }
+  .proj p { font-size: 8.3pt; color: #2c3646; }
+
+  .method { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2mm; }
+  .step { text-align: left; background: #f6f8fa; border-radius: 1.6mm; padding: 2.5mm; }
+  .step b { display: block; font-size: 8.3pt; color: var(--accent); margin-bottom: .6mm; }
+  .step span { font-size: 7.8pt; color: #2c3646; }
+
+  .foot { position: relative; }
+  .pnum { font-size: 7.5pt; color: var(--muted); text-align: right; margin-top: 4mm; }
+</style>
+</head>
+<body>
+
+<!-- ======================= PAGE 1 ======================= -->
+<section class="page">
+  <aside>
+    <div class="monogram">KD</div>
+
+    <h3>Contact</h3>
+    <div class="contact">
+      <div><span class="k">◎</span>Cocody Anono, Abidjan — Côte d’Ivoire</div>
+      <div><span class="k">✆</span>+225 07 47 06 44 47</div>
+      <div><span class="k">@</span>oulai.davis.pro@gmail.com</div>
+      <div><span class="k">in</span>linkedin.com/in/oulai-kennest-davis</div>
+      <div><span class="k">↗</span>kennest.github.io/portfolio</div>
+      <div><span class="k">⛟</span>Permis BCDE · véhiculé</div>
+    </div>
+
+    <h3>Compétences clés</h3>
+    <div class="skill"><b>Analyse &amp; conception</b>
+      <div class="tags"><i class="hl">Recueil des besoins</i><i>Spécifications</i><i>Modélisation de données</i><i>Agile</i></div></div>
+    <div class="skill"><b>IA appliquée au développement</b>
+      <div class="tags"><i class="hl">LLM</i><i class="hl">RAG</i><i>Recherche sémantique</i><i class="hl">LangChain / LangGraph</i><i>Ollama</i><i>Qdrant</i><i>Chroma</i><i>Assistants IA</i></div></div>
+    <div class="skill"><b>Backend</b>
+      <div class="tags"><i class="hl">Python</i><i class="hl">Django / DRF</i><i>API REST</i><i>Laravel</i><i>Symfony</i><i>Java</i></div></div>
+    <div class="skill"><b>Mobile</b>
+      <div class="tags"><i class="hl">Flutter / Dart</i><i>React Native</i><i>Hors-ligne &amp; synchro</i></div></div>
+    <div class="skill"><b>Web</b>
+      <div class="tags"><i>HTML5 / CSS3</i><i>JavaScript</i><i>Bootstrap</i><i>htmx</i></div></div>
+    <div class="skill"><b>Données</b>
+      <div class="tags"><i class="hl">PostgreSQL</i><i>SQL</i><i>Redis</i></div></div>
+    <div class="skill"><b>DevOps &amp; qualité</b>
+      <div class="tags"><i>Docker / Compose</i><i>Nginx</i><i>Gunicorn</i><i>Celery</i><i>Git</i><i>Tests</i></div></div>
+    <div class="skill"><b>Sécurité &amp; services</b>
+      <div class="tags"><i>Keycloak</i><i>SSO / OIDC</i><i>OTP</i><i>Firebase / FCM</i><i>Paiements</i></div></div>
+
+    <h3>Savoir-être</h3>
+    <ul>
+      <li>Esprit d’analyse et de synthèse</li>
+      <li>Rigueur et sens de la qualité</li>
+      <li>Travail en équipe pluridisciplinaire</li>
+      <li>Pédagogie : formation d’utilisateurs et de stagiaires</li>
+    </ul>
+  </aside>
+
+  <main>
+    <header class="top">
+      <h1>Kennest Davis <strong>OULAI</strong></h1>
+      <div class="role">Analyste Développeur</div>
+      <div class="role-sub">Ingénieur logiciel Full Stack &amp; Mobile · Intégration de l’IA · Master II Génie Logiciel</div>
+    </header>
+
+    <div class="kpis">
+      <div class="kpi"><b>10+ ans</b><span>en développement logiciel</span></div>
+      <div class="kpi"><b>Bac+5</b><span>Master II Génie Logiciel</span></div>
+      <div class="kpi"><b>Play &amp; App Store</b><span>applications publiées</span></div>
+      <div class="kpi"><b>3 pays</b><span>déploiements : CI, Niger, RCA</span></div>
+    </div>
+
+    <h2>Profil</h2>
+    <p class="profile">
+      Analyste développeur titulaire d’un <b>Master II en Génie Logiciel</b>, avec <b>plus de 10 ans d’expérience</b>
+      dans l’analyse, la conception et le développement d’applications web et mobiles. J’interviens sur l’ensemble du cycle
+      de vie : <b>recueil et analyse des besoins utilisateurs</b>, modélisation, développement (Django/Python, Flutter/Dart),
+      tests, mise en production conteneurisée, maintenance évolutive et <b>documentation technique</b>.
+      J’intègre les <b>outils d’IA générative</b> (LLM, RAG, recherche sémantique, assistants de code) à la fois dans mes
+      pratiques de développement et dans les solutions livrées. Habitué aux projets à fort enjeu (santé publique, suivi-évaluation,
+      services numériques grand public) menés avec des équipes pluridisciplinaires et des partenaires institutionnels.
+    </p>
+
+    <h2>Expérience professionnelle</h2>
+
+    <div class="job">
+      <div class="job-head"><h4>Développeur Senior Web &amp; Mobile — <em>PAC-CI / ANRS</em></h4><span class="when">Janv. 2019 – Aujourd’hui</span></div>
+      <div class="where">Abidjan · CDI · Programme de recherche en santé publique</div>
+      <ul>
+        <li><b>Analyse des besoins</b> avec les équipes de recherche et de terrain, rédaction des spécifications et conception des applications de collecte, de suivi et d’exploitation de données.</li>
+        <li>Développement d’applications <b>Flutter</b> et de backends / API pour la saisie et le suivi de données sanitaires, avec fonctionnement hors-ligne et synchronisation.</li>
+        <li><b>PAANTHER</b> : application d’aide à la décision clinique implémentant un algorithme de l’OMS (traduction des règles métier en logique applicative).</li>
+        <li><b>Optima Niger</b> (React Native) : application de randomisation ; déploiement et formation des agents à Zinder.</li>
+        <li><b>WakoBo Ti Kodro</b> (RCA) : suivi des femmes enceintes ; formation des agents de santé et matrones sur place.</li>
+        <li><b>LASCOPE</b> (Symfony) : maintenance évolutive et optimisation de la plateforme de suivi des patients atteints de la fièvre de Lassa.</li>
+        <li>Encadrement de stagiaires : <b>analyse conceptuelle</b> et bonnes pratiques de développement.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-head"><h4>Consultant Développeur — <em>ALLIANCE CIV</em></h4><span class="when">Janv. 2022 – Mars 2023</span></div>
+      <div class="where">Abidjan · Freelance · Système d’information de suivi-évaluation (SIRA)</div>
+      <ul>
+        <li>Analyse des processus métier d’ONG et bailleurs : suivi d’indicateurs, gestion multi-pays / multi-partenaires, planification PSM, traçabilité budgétaire.</li>
+        <li>Conception de la base <b>PostgreSQL</b>, développement de la plateforme <b>Django</b>, des <b>API REST (DRF)</b> et de l’application <b>Flutter</b> de collecte mobile.</li>
+        <li>Gestion fine des droits (permissions personnalisées) et génération de rapports pour les bailleurs.</li>
+      </ul>
+    </div>
+  </main>
+</section>
+
+<!-- ======================= PAGE 2 ======================= -->
+<section class="page">
+  <aside>
+    <h3>Formation</h3>
+    <div class="edu"><b>Master II — Génie Logiciel</b><p>ITES, Abidjan</p><p class="sub">2015 – 2017 · Mention Assez bien</p></div>
+    <div class="edu"><b>BTS Informatique — Développeur d’Applications</b><p>ITES, Abidjan</p><p class="sub">2010 – 2012 · Mention Bien</p></div>
+
+    <h3>Certifications</h3>
+    <ul>
+      <li>Développer des agents IA avec LangChain et LangGraph <span class="sub">— LinkedIn Learning, 2025</span></li>
+      <li>Allez plus loin avec le framework Django <span class="sub">— OpenClassrooms</span></li>
+      <li>L’essentiel de Flutter <span class="sub">— LinkedIn Learning</span></li>
+    </ul>
+
+    <h3>Langues</h3>
+    <div class="edu"><b>Français</b><p class="sub">Langue maternelle</p></div>
+    <div class="edu"><b>Anglais</b><p class="sub">Intermédiaire — lecture de documentation technique</p></div>
+
+    <h3>Domaines métier</h3>
+    <ul>
+      <li>Santé publique &amp; recherche</li>
+      <li>Suivi-évaluation de projets</li>
+      <li>Digitalisation d’outils métiers</li>
+      <li>VOD, streaming &amp; paiements</li>
+      <li>IA documentaire &amp; assistants</li>
+    </ul>
+
+    <h3>Centres d’intérêt</h3>
+    <ul>
+      <li>Basketball en club depuis 12 ans</li>
+      <li>Écologie</li>
+      <li>Cinéma</li>
+    </ul>
+
+    <h3>Références</h3>
+    <p>Disponibles sur demande.</p>
+  </aside>
+
+  <main>
+    <div class="job" style="margin-top:0">
+      <div class="job-head"><h4>Consultant Développeur Mobile — <em>Côte Ouest Audiovisuel</em></h4><span class="when">Janv. 2021 – Sept. 2025</span></div>
+      <div class="where">Abidjan · Freelance · Applications VOD grand public (Play Store)</div>
+      <ul>
+        <li>Développement et maintenance de <b>Kiwi</b> et <b>MyNina</b> : lecture de flux live, téléchargement, profils, favoris.</li>
+        <li>Intégration des paiements <b>Mobile Money</b> et carte bancaire.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-head"><h4>Développeur Mobile — <em>Inspecto SAS</em></h4><span class="when">Janv. 2025 – Août 2025</span></div>
+      <div class="where">Abidjan · Freelance · Application d’inspection qualité (Android &amp; iOS)</div>
+      <ul>
+        <li>Maintenance évolutive d’<b>Inspecto DQI</b> : refonte de l’interface, ajout d’une authentification <b>OTP</b>.</li>
+        <li>Diagnostic et correction d’anomalies, tests de non-régression avant publication sur les stores.</li>
+      </ul>
+    </div>
+
+    <h2>Réalisations sélectionnées</h2>
+    <div class="projects">
+      <div class="proj"><h5>SIRA — Web &amp; Mobile</h5><div class="ctx">Alliance CIV · Django · DRF · PostgreSQL · Flutter</div>
+        <p>Système d’information de suivi-évaluation et de rapportage de projets, avec collecte mobile synchronisée.</p></div>
+      <div class="proj"><h5>VERITHESE</h5><div class="ctx">Django · Flutter · API REST</div>
+        <p>Soumission, suivi et évaluation de projets de recherche, avec tableaux de bord et espace de suivi.</p></div>
+      <div class="proj"><h5>PAANTHER</h5><div class="ctx">PAC-CI / ANRS · Flutter</div>
+        <p>Aide à la décision clinique fondée sur un algorithme de l’OMS, utilisée par des agents de santé.</p></div>
+      <div class="proj"><h5>CONNECT AVVIH</h5><div class="ctx">PAC-CI · Mobile</div>
+        <p>Accompagnement des adolescents vivant avec le VIH : contenus éducatifs, vidéos, quiz, points et badges.</p></div>
+      <div class="proj"><h5>KIWI &amp; MYNINA</h5><div class="ctx">Côte Ouest Audiovisuel · Flutter</div>
+        <p>Applications VOD : chaînes en direct, téléchargement hors-ligne, profils, paiements mobiles.</p></div>
+      <div class="proj"><h5>ATELIO</h5><div class="ctx">Projet personnel · en cours</div>
+        <p>Gestion d’ateliers de couture : clients, mensurations, commandes, mode hors-ligne, synchro cloud, QR code.</p></div>
+    </div>
+
+    <h2>IA &amp; développement logiciel</h2>
+    <div class="job">
+      <ul>
+        <li>Conception d’<b>architectures RAG</b> : indexation de documents, recherche sémantique (Qdrant, Chroma) et génération de réponses par LLM.</li>
+        <li>Développement d’<b>agents IA</b> avec <b>LangChain</b> et <b>LangGraph</b> (certification 2025).</li>
+        <li>Exécution de <b>modèles locaux</b> (Ollama) pour des assistants respectant la confidentialité des données.</li>
+        <li>Usage quotidien d’<b>assistants IA de code</b> pour accélérer l’analyse, le prototypage, la rédaction de tests et de documentation, avec relecture systématique.</li>
+      </ul>
+    </div>
+
+    <h2>Ma méthode de travail</h2>
+    <div class="method">
+      <div class="step"><b>1 · Analyser</b><span>Entretiens utilisateurs, cahier des charges, spécifications fonctionnelles.</span></div>
+      <div class="step"><b>2 · Concevoir</b><span>Modélisation des données, architecture, maquettes et API.</span></div>
+      <div class="step"><b>3 · Développer &amp; tester</b><span>Code versionné, tests, revue, déploiement Docker.</span></div>
+      <div class="step"><b>4 · Documenter &amp; former</b><span>Documentation technique, guides et formation des utilisateurs.</span></div>
+    </div>
+
+    <div class="pnum">Oulai Kennest Davis · Candidature Analyste Développeur · 2/2</div>
+  </main>
+</section>
+
+</body>
+</html>
