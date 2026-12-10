@@ -1,110 +1,86 @@
 <!DOCTYPE html>
-<html class="no-js" lang="fr">
+<html lang="fr">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Sira Base | Portfolio Oulai Kennest Davis</title>
-  <meta name="description" content="Application Web Sira Base" />
-  <link rel="icon" href="../assets/img/favicon.ico" />
-  <link rel="stylesheet" href="../assets/css/bootstrap.min.css" />
-  <link rel="stylesheet" href="../assets/css/fontawesome.css" />
-  <link rel="stylesheet" href="../assets/css/slick.css" />
-  <link rel="stylesheet" href="../assets/css/lightgallery.min.css" />
-  <link rel="stylesheet" href="../assets/css/animate.css" />
-  <link rel="stylesheet" href="../assets/css/style.css" />
-  <link rel="stylesheet" href="../assets/css/modern.css" />
+  <meta name="description" content="Application Web Sira Base">
+  <meta name="theme-color" content="#13202e">
+  <link rel="icon" href="../assets/img/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="../assets/css/site.css">
 </head>
+
 <body>
-  <header class="st-site-header st-style1 st-sticky-header">
-    <div class="st-main-header">
-      <div class="container">
-        <div class="st-main-header-in">
-          <div class="st-main-header-left">
-            <a class="st-site-branding" href="../index.html"></a>
-          </div>
-          <div class="st-main-header-right">
-            <div class="st-nav">
-              <ul class="st-nav-list st-onepage-nav">
-                <li><a href="../index.html#home">Accueil</a></li>
-                <li><a href="../index.html#about">À propos</a></li>
-                <li><a href="../index.html#resume">Parcours</a></li>
-                <li><a href="../index.html#portfolio">Projets</a></li>
-              </ul>
-            </div>
-          </div>
-        </div>
-      </div>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="../index.html" aria-label="Accueil">
+        <span class="brand-mark">K<span>D</span></span>
+        <span>Kennest Davis Oulai</span>
+      </a>
+      <button class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span></button>
+      <nav class="nav" id="nav" aria-label="Navigation principale">
+        <a href="../index.html#about">À propos</a>
+        <a href="../index.html#experience">Parcours</a>
+        <a href="../index.html#projects">Projets</a>
+        <a href="../index.html#contact">Contact</a>
+        <a class="btn btn-primary btn-sm" href="../doc/CV-FR.pdf?v=2026-12" target="_blank" rel="noopener">CV</a>
+      </nav>
     </div>
   </header>
-  <div class="st-content">
-    <div class="st-page-heading st-dynamic-bg" data-src="../assets/img/portfolio/sira-base/sira-base.png">
+
+  <main>
+    <section class="project-hero">
       <div class="container">
-        <div class="st-page-heading-in text-center">
-          <h1 class="st-page-heading-title">Sira Base</h1>
-          <div class="st-post-label">
-            <span>Type: <strong>Web</strong></span>
-            <span>Année: 2022-2024</span>
-          </div>
-        </div>
+        <a class="back" href="../index.html#projects"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5m6 6-6-6 6-6"/></svg> Tous les projets</a>
+        <h1>Sira Base</h1>
+        <p class="lead">Application Web Sira Base</p>
+        <div class="meta-row"><span class="tag">Type : <b>Web</b></span><span class="tag">Année : <b>2022-2024</b></span></div>
       </div>
-    </div>
-    <div class="st-height-b100 st-height-lg-b80"></div>
+    </section>
+
+    <section class="gallery-wrap" aria-label="Captures d’écran">
+      <div class="gallery is-web">
+        <button type="button" data-lightbox aria-label="Agrandir : Sira Base Dashboard"><img src="../assets/img/portfolio/sira-base/sira-base.png" alt="Sira Base Dashboard" loading="lazy"></button>
+      </div>
+      <p class="gallery-hint">Faites défiler et cliquez sur une capture pour l’agrandir.</p>
+    </section>
+    <section class="section" style="padding-top:72px">
+      <div class="container">
+        <article class="prose">
+        <h2>Objectif</h2>
+        <p>Plateforme Web centralisant les indicateurs et données agrégées des applications Sira Mobile.</p>
+        <h2>Rôle</h2>
+        <ul>
+        <li>Développement backend Django + API REST</li>
+        <li>Tableaux de bord dynamiques</li>
+        <li>Optimisation requêtes et indexation DB</li>
+        </ul>
+        <h2>Stack</h2>
+        <p>Django, DRF, PostgreSQL, Charts JS, Docker.</p>
+        <h2>Fonctionnalités</h2>
+        <ul>
+        <li>Gestion rôles & permissions</li>
+        <li>Exports CSV / PDF</li>
+        <li>Dashboard temps réel</li>
+        </ul>
+        <h2>Impact</h2>
+        <p>Amélioration de la visibilité des données terrain et décisions plus rapides.</p>
+        </article>
+        <nav class="pager" aria-label="Navigation entre projets"><a class="prev" href="sira-mobile-v2.html"><small>← Projet précédent</small><b>SIRA Mobile</b></a><a class="next" href="kiwi.html"><small>Projet suivant →</small><b>Kiwi VOD</b></a></nav>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
     <div class="container">
-      <div class="row">
-        <div class="col-lg-10 offset-lg-1">
-          <div class="st-post-details st-style1">
-            <h2>Objectif</h2>
-            <p>Plateforme Web centralisant les indicateurs et données agrégées des applications Sira Mobile.</p>
-            <h2>Rôle</h2>
-            <ul>
-              <li>Développement backend Django + API REST</li>
-              <li>Tableaux de bord dynamiques</li>
-              <li>Optimisation requêtes et indexation DB</li>
-            </ul>
-            <h2>Stack</h2>
-            <p>Django, DRF, PostgreSQL, Charts JS, Docker.</p>
-            <h2>Fonctionnalités</h2>
-            <ul>
-              <li>Gestion rôles & permissions</li>
-              <li>Exports CSV / PDF</li>
-              <li>Dashboard temps réel</li>
-            </ul>
-            <h2>Galerie</h2>
-            <div class="st-slider st-style1">
-              <div class="slick-container" data-autoplay="0" data-loop="1" data-speed="600" data-center="0" data-slides-per-view="1">
-                <div class="slick-wrapper">
-                  <div class="slick-slide-in"><img class="st-zoom-in" src="../assets/img/portfolio/sira-base/sira-base.png" alt="Sira Base Dashboard" /></div>
-                </div>
-              </div>
-              <div class="pagination st-style2"></div>
-            </div>
-            <div class="st-height-b40 st-height-lg-b30"></div>
-            <h2>Impact</h2>
-            <p>Amélioration de la visibilité des données terrain et décisions plus rapides.</p>
-          </div>
-          <div class="st-height-b60 st-height-lg-b60"></div>
-          <div class="st-post-btn-gropu">
-            <a href="mynina.html" class="st-btn st-style2 st-color1 st-size-medium">Projet précédent</a>
-            <a href="verithese-v2.html" class="st-btn st-style2 st-color1 st-size-medium">Projet suivant</a>
-          </div>
-        </div>
-      </div>
-    </div>
-    <div class="st-height-b100 st-height-lg-b80"></div>
-  </div>
-  <footer>
-    <div class="container">
-      <div class="text-center">
-        <div class="stopyright-text">© 2025 Oulai Kennest Davis — Tous droits réservés.</div>
-      </div>
+      <span>© <span data-year>2026</span> Oulai Kennest Davis — Analyste Développeur Web &amp; Mobile</span>
+      <a href="../index.html#contact" style="color:#dbe4ee">Me contacter →</a>
     </div>
   </footer>
-  <script src="../assets/js/jquery-1.12.4.min.js"></script>
-  <script src="../assets/js/jquery.slick.min.js"></script>
-  <script src="../assets/js/lightgallery.min.js"></script>
-  <script src="../assets/js/wow.min.js"></script>
-  <script src="../assets/js/ripples.min.js"></script>
-  <script src="../assets/js/main.js"></script>
-  <script src="../assets/js/tilt.js"></script>
+
+  <script src="../assets/js/site.js" defer></script>
 </body>
 </html>

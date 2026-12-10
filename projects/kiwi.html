@@ -1,137 +1,102 @@
 <!DOCTYPE html>
-<html class="no-js" lang="fr">
+<html lang="fr">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Kiwi | Portfolio Oulai Kennest Davis</title>
-  <meta name="description" content="Plateforme de suivi et engagement utilisateur Kiwi" />
-  <link rel="icon" href="../assets/img/favicon.ico" />
-  <link rel="stylesheet" href="../assets/css/bootstrap.min.css" />
-  <link rel="stylesheet" href="../assets/css/fontawesome.css" />
-  <link rel="stylesheet" href="../assets/css/slick.css" />
-  <link rel="stylesheet" href="../assets/css/lightgallery.min.css" />
-  <link rel="stylesheet" href="../assets/css/animate.css" />
-  <link rel="stylesheet" href="../assets/css/style.css" />
-  <link rel="stylesheet" href="../assets/css/modern.css" />
-  <style>
-    .st-slider.project-mobile .slick-slide-in {display:flex;justify-content:center;}
-    .st-slider.project-mobile .slick-slide-in img{width:450px;height:700px;object-fit:cover;max-width:100%;border-radius:12px;box-shadow:0 4px 16px rgba(0,0,0,.25);}
-    @media (max-width:600px){
-      .st-slider.project-mobile .slick-slide-in img{width:260px;height:400px;}
-    }
-  </style>
+  <meta name="description" content="Plateforme de suivi et engagement utilisateur Kiwi">
+  <meta name="theme-color" content="#13202e">
+  <link rel="icon" href="../assets/img/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="../assets/css/site.css">
 </head>
+
 <body>
-  <header class="st-site-header st-style1 st-sticky-header">
-    <div class="st-main-header">
-      <div class="container">
-        <div class="st-main-header-in">
-          <div class="st-main-header-left">
-            <a class="st-site-branding" href="../index.html"></a>
-          </div>
-          <div class="st-main-header-right">
-            <div class="st-nav">
-              <ul class="st-nav-list st-onepage-nav">
-                <li><a href="../index.html#home">Accueil</a></li>
-                <li><a href="../index.html#about">À propos</a></li>
-                <li><a href="../index.html#resume">Parcours</a></li>
-                <li><a href="../index.html#portfolio">Projets</a></li>
-              </ul>
-            </div>
-          </div>
-        </div>
-      </div>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="../index.html" aria-label="Accueil">
+        <span class="brand-mark">K<span>D</span></span>
+        <span>Kennest Davis Oulai</span>
+      </a>
+      <button class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span></button>
+      <nav class="nav" id="nav" aria-label="Navigation principale">
+        <a href="../index.html#about">À propos</a>
+        <a href="../index.html#experience">Parcours</a>
+        <a href="../index.html#projects">Projets</a>
+        <a href="../index.html#contact">Contact</a>
+        <a class="btn btn-primary btn-sm" href="../doc/CV-FR.pdf?v=2026-12" target="_blank" rel="noopener">CV</a>
+      </nav>
     </div>
   </header>
-  <div class="st-content">
-    <div class="st-page-heading st-dynamic-bg" data-src="../assets/img/portfolio/kiwi/home-connected.png">
+
+  <main>
+    <section class="project-hero">
       <div class="container">
-        <div class="st-page-heading-in text-center">
-          <h1 class="st-page-heading-title">Kiwi</h1>
-          <div class="st-post-label">
-            <span>Type: <strong>Mobile</strong></span>
-            <span>Année: 2023-2025</span>
-          </div>
-        </div>
+        <a class="back" href="../index.html#projects"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5m6 6-6-6 6-6"/></svg> Tous les projets</a>
+        <h1>Kiwi</h1>
+        <p class="lead">Plateforme de suivi et engagement utilisateur Kiwi</p>
+        <div class="meta-row"><span class="tag">Type : <b>Mobile</b></span><span class="tag">Année : <b>2023-2025</b></span></div>
       </div>
-    </div>
-    <div class="st-height-b100 st-height-lg-b80"></div>
+    </section>
+
+    <section class="gallery-wrap" aria-label="Captures d’écran">
+      <div class="gallery">
+        <button type="button" data-lightbox aria-label="Agrandir : splash"><img src="../assets/img/portfolio/kiwi/splash.png" alt="splash" loading="lazy"></button>
+        <button type="button" data-lightbox aria-label="Agrandir : login"><img src="../assets/img/portfolio/kiwi/login.png" alt="login" loading="lazy"></button>
+        <button type="button" data-lightbox aria-label="Agrandir : home-one"><img src="../assets/img/portfolio/kiwi/home-one.png" alt="home-one" loading="lazy"></button>
+        <button type="button" data-lightbox aria-label="Agrandir : home-two"><img src="../assets/img/portfolio/kiwi/home-two.png" alt="home-two" loading="lazy"></button>
+        <button type="button" data-lightbox aria-label="Agrandir : home-connected"><img src="../assets/img/portfolio/kiwi/home-connected.png" alt="home-connected" loading="lazy"></button>
+        <button type="button" data-lightbox aria-label="Agrandir : sidebar"><img src="../assets/img/portfolio/kiwi/sidebar.png" alt="sidebar" loading="lazy"></button>
+        <button type="button" data-lightbox aria-label="Agrandir : collection"><img src="../assets/img/portfolio/kiwi/collection.png" alt="collection" loading="lazy"></button>
+        <button type="button" data-lightbox aria-label="Agrandir : movie-details"><img src="../assets/img/portfolio/kiwi/movie-details.png" alt="movie-details" loading="lazy"></button>
+        <button type="button" data-lightbox aria-label="Agrandir : program-details"><img src="../assets/img/portfolio/kiwi/program-details.png" alt="program-details" loading="lazy"></button>
+        <button type="button" data-lightbox aria-label="Agrandir : live"><img src="../assets/img/portfolio/kiwi/live.png" alt="live" loading="lazy"></button>
+        <button type="button" data-lightbox aria-label="Agrandir : download-page"><img src="../assets/img/portfolio/kiwi/download-page.png" alt="download-page" loading="lazy"></button>
+        <button type="button" data-lightbox aria-label="Agrandir : download-episode"><img src="../assets/img/portfolio/kiwi/download-episode.png" alt="download-episode" loading="lazy"></button>
+        <button type="button" data-lightbox aria-label="Agrandir : purchase-history"><img src="../assets/img/portfolio/kiwi/purchase-history.png" alt="purchase-history" loading="lazy"></button>
+        <button type="button" data-lightbox aria-label="Agrandir : account"><img src="../assets/img/portfolio/kiwi/account.png" alt="account" loading="lazy"></button>
+      </div>
+      <p class="gallery-hint">Faites défiler et cliquez sur une capture pour l’agrandir.</p>
+    </section>
+    <section class="section" style="padding-top:72px">
+      <div class="container">
+        <article class="prose">
+        <h2>Objectif</h2>
+        <p>Application mobile de fidélisation et d'accompagnement utilisateur avec segmentation marketing.</p>
+        <h2>Rôle</h2>
+        <ul>
+        <li>Architecture Flutter (Clean + State Management)</li>
+        <li>Intégration API REST & WebSockets</li>
+        <li>Optimisation performances (lazy load, cache)</li>
+        </ul>
+        <h2>Stack</h2>
+        <p><strong>Mobile:</strong> Flutter – <strong>Backend:</strong> Django – <strong>DB:</strong> PostgreSQL – <strong>Messaging:</strong> Firebase</p>
+        <h2>Fonctionnalités</h2>
+        <ul>
+        <li>Auth + profil</li>
+        <li>Segmentations dynamiques</li>
+        <li>Notifications ciblées</li>
+        <li>Statistiques d'usage</li>
+        </ul>
+        <h2>Impact</h2>
+        <p>Augmentation de la rétention utilisateur de 25% après 3 mois.</p>
+        <h2>Liens</h2>
+        <ul><li><em>Interne</em></li></ul>
+        </article>
+        <nav class="pager" aria-label="Navigation entre projets"><a class="prev" href="sira-base.html"><small>← Projet précédent</small><b>SIRA Web</b></a><a class="next" href="mynina.html"><small>Projet suivant →</small><b>MyNina</b></a></nav>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
     <div class="container">
-      <div class="row">
-        <div class="col-lg-10 offset-lg-1">
-          <div class="st-post-details st-style1">
-            <h2>Objectif</h2>
-            <p>Application mobile de fidélisation et d'accompagnement utilisateur avec segmentation marketing.</p>
-            <h2>Rôle</h2>
-            <ul>
-              <li>Architecture Flutter (Clean + State Management)</li>
-              <li>Intégration API REST & WebSockets</li>
-              <li>Optimisation performances (lazy load, cache)</li>
-            </ul>
-            <h2>Stack</h2>
-            <p><strong>Mobile:</strong> Flutter – <strong>Backend:</strong> Django – <strong>DB:</strong> PostgreSQL – <strong>Messaging:</strong> Firebase</p>
-            <h2>Fonctionnalités</h2>
-            <ul>
-              <li>Auth + profil</li>
-              <li>Segmentations dynamiques</li>
-              <li>Notifications ciblées</li>
-              <li>Statistiques d'usage</li>
-            </ul>
-            <h2>Galerie</h2>
-            <div class="st-slider st-style1 project-mobile">
-              <div class="slick-container" data-autoplay="0" data-loop="1" data-speed="700" data-center="0" data-slides-per-view="1">
-                <div class="slick-wrapper">
-                  <div class="slick-slide-in"><img class="st-zoom-in" src="../assets/img/portfolio/kiwi/splash.png" alt="splash" /></div>
-                  <div class="slick-slide-in"><img class="st-zoom-in" src="../assets/img/portfolio/kiwi/login.png" alt="login" /></div>
-                  <div class="slick-slide-in"><img class="st-zoom-in" src="../assets/img/portfolio/kiwi/home-one.png" alt="home-one" /></div>
-                  <div class="slick-slide-in"><img class="st-zoom-in" src="../assets/img/portfolio/kiwi/home-two.png" alt="home-two" /></div>
-                  <div class="slick-slide-in"><img class="st-zoom-in" src="../assets/img/portfolio/kiwi/home-connected.png" alt="home-connected" /></div>
-                  <div class="slick-slide-in"><img class="st-zoom-in" src="../assets/img/portfolio/kiwi/sidebar.png" alt="sidebar" /></div>
-                  <div class="slick-slide-in"><img class="st-zoom-in" src="../assets/img/portfolio/kiwi/collection.png" alt="collection" /></div>
-                  <div class="slick-slide-in"><img class="st-zoom-in" src="../assets/img/portfolio/kiwi/movie-details.png" alt="movie-details" /></div>
-                  <div class="slick-slide-in"><img class="st-zoom-in" src="../assets/img/portfolio/kiwi/program-details.png" alt="program-details" /></div>
-                  <div class="slick-slide-in"><img class="st-zoom-in" src="../assets/img/portfolio/kiwi/live.png" alt="live" /></div>
-                  <div class="slick-slide-in"><img class="st-zoom-in" src="../assets/img/portfolio/kiwi/download-page.png" alt="download-page" /></div>
-                  <div class="slick-slide-in"><img class="st-zoom-in" src="../assets/img/portfolio/kiwi/download-episode.png" alt="download-episode" /></div>
-                  <div class="slick-slide-in"><img class="st-zoom-in" src="../assets/img/portfolio/kiwi/purchase-history.png" alt="purchase-history" /></div>
-                  <div class="slick-slide-in"><img class="st-zoom-in" src="../assets/img/portfolio/kiwi/account.png" alt="account" /></div>
-                </div>
-              </div>
-              <div class="pagination st-style2"></div>
-              <div class="swipe-arrow st-style1 st-hidden">
-                <div class="slick-arrow-left"><i class="fa fa-angle-left"></i></div>
-                <div class="slick-arrow-right"><i class="fa fa-angle-right"></i></div>
-              </div>
-            </div>
-            <div class="st-height-b40 st-height-lg-b30"></div>
-            <h2>Impact</h2>
-            <p>Augmentation de la rétention utilisateur de 25% après 3 mois.</p>
-            <h2>Liens</h2>
-            <ul><li><em>Interne</em></li></ul>
-          </div>
-          <div class="st-height-b60 st-height-lg-b60"></div>
-          <div class="st-post-btn-gropu">
-            <a href="verithese-v2.html" class="st-btn st-style2 st-color1 st-size-medium">Projet précédent</a>
-            <a href="sira-mobile-v2.html" class="st-btn st-style2 st-color1 st-size-medium">Projet suivant</a>
-          </div>
-        </div>
-      </div>
-    </div>
-    <div class="st-height-b100 st-height-lg-b80"></div>
-  </div>
-  <footer>
-    <div class="container">
-      <div class="text-center">
-        <div class="stopyright-text">© 2025 Oulai Kennest Davis — Tous droits réservés.</div>
-      </div>
+      <span>© <span data-year>2026</span> Oulai Kennest Davis — Analyste Développeur Web &amp; Mobile</span>
+      <a href="../index.html#contact" style="color:#dbe4ee">Me contacter →</a>
     </div>
   </footer>
-  <script src="../assets/js/jquery-1.12.4.min.js"></script>
-  <script src="../assets/js/jquery.slick.min.js"></script>
-  <script src="../assets/js/lightgallery.min.js"></script>
-  <script src="../assets/js/wow.min.js"></script>
-  <script src="../assets/js/ripples.min.js"></script>
-  <script src="../assets/js/main.js"></script>
-  <script src="../assets/js/tilt.js"></script>
+
+  <script src="../assets/js/site.js" defer></script>
 </body>
 </html>
